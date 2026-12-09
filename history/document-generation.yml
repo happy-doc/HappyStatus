@@ -1,7 +1,7 @@
 url: https://service.gohappydoc.com/api-server/healthcheck/deep
 status: up
 code: 200
-responseTime: 257
-lastUpdated: 2026-12-08T23:05:54.180Z
+responseTime: 169
+lastUpdated: 2026-12-09T23:06:58.423Z
 startTime: 2024-11-20T23:38:48.222Z
 generator: Upptime <https://github.com/upptime/upptime>
